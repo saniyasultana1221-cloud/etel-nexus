@@ -11,3 +11,4 @@ project contributions, and professional learning at CloudEtel.
 |-----|------|-------------------|--------|---------|
 | 01 | 08 Dec 2026 | Product Research, Figma UI Mapping, Frontend Architecture, Networking Fundamentals & GitHub Setup | Completed | [View Day 01](./Day-01/) |
 | 02 | 09 Dec 2026 | Ubuntu Server Setup, VirtualBox, WSL, Docker Fundamentals, Next.js & Internationalization | Completed | [View Day 02](./Day-02/) |
+| 08 | 16 Dec 2026 | Reach Care Dashboard Implementation, Code Quality Validation, Git Workflow, NGINX, Traefik, NetBox, CSR, SSR & Hydration | Completed | [View Day 08](./Day-08/) |
