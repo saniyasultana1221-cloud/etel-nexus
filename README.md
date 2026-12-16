@@ -1,0 +1,12 @@
+# Saniya Sultana | CloudEtel
+
+## Overview
+
+This repository documents my daily work, technical research,
+project contributions, and professional learning at CloudEtel.
+
+## Daily Work Updates
+
+| Day | Date | Tasks & Activities | Status | Details |
+|-----|------|-------------------|--------|---------|
+| 01 | 08 Dec 2026 | Product Research, Figma UI Mapping, Frontend Architecture, Networking Fundamentals & GitHub Setup | Completed | [View Day 01](./Day-01/) |
